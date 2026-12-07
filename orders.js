@@ -3,3 +3,4 @@ app.get('/order/:id', async (req, res) => {
   const result = await db.query(query);
   res.json(result);
 });
+const apiKey = "test-fake-key-12345";
